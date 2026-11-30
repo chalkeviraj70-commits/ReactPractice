@@ -11,6 +11,8 @@ import ArraywithMap from './ASS25_11/ASS2ArrayWithMap';
 import Calc from './ASS25_11/Calculator';
 import Heading from './Ass27_11/CardHeading';
 import CardSameContent from './Ass27_11/CardWithSameContent';
+import CardWithobj from './Ass27_11/Ass2/CardWithObj';
+import HeaderPart from './Ass27_11/Ass2/HeaderPart';
 
 function App() {
   return (
@@ -25,7 +27,7 @@ function App() {
       {/* <ArraywithObj /> */}
       {/* <ArraywithMap /> */}
       {/* <Calc/> */}
-      <Heading />
+      {/* <Heading />
       <div className='Card'>
         <CardSameContent />
         <CardSameContent />
@@ -33,6 +35,13 @@ function App() {
         <CardSameContent />
         <CardSameContent />
         <CardSameContent />
+      </div> */}
+      <HeaderPart />
+
+      <div className='Appdiv'>
+
+      <CardWithobj />
+
       </div>
 
 
