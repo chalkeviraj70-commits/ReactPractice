@@ -1,0 +1,33 @@
+.Hnavbar{
+    height: 90px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#navlogo{
+    height: 70px;
+    width: 100px;
+}
+.Hnav{
+    height: 90px;
+    width: 70%;
+    display: flex;
+    /* justify-content: right; */
+}
+.Hnav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+.Hnav ul li{
+    color: white;
+    list-style-type: none;
+    font-size: 20px;
+}
+
+.Hnav ul li:hover{
+    color: red;
+}
