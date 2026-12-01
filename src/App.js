@@ -21,6 +21,7 @@ import img3 from './Ass1_12/apsirent.jpg'
 import img4 from './Ass1_12/kota.jpg'
 import img5 from './Ass1_12/bhaukaal.jpg'
 import img6 from './Ass1_12/Dark.jpg'
+import StateEx from './Ass1_12/StateProject';
 
 function App() {
   return (
@@ -50,7 +51,7 @@ function App() {
 
       <CardWithobj /> */}
       {/* <Greatingmsg /> */}
-      <div className=' outter'>
+      {/* <div className=' outter'>
       <div className='propsApp'>
       <PropsSample sid={1} 
         sname={"Scam 1992: The Harshad Mehta Story"} 
@@ -92,8 +93,10 @@ function App() {
         discription="Dark is a German science-fiction mystery thriller series on Netflix about missing children in the fictional town of Winden exposing deep secrets, time travel, and intertwined fates across four families and multiple generations."
           />
           </div>
-          </div>
-
+          </div> */}
+       <div className='stateapp'>
+          <StateEx />
+</div>
       </div>
 
 
