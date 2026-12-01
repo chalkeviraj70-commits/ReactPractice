@@ -1,0 +1,41 @@
+.propsdiv{
+    /* height: 600px; */
+    /* width: 300px; */
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 20px;
+box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;}
+#ph1{
+    color: rgb(255, 0, 191);
+    text-align: center;
+}
+#pimg{
+    height: 350px;
+    width: 90%;
+
+}
+#disp{
+    text-align: center;
+}
+#pbut{
+    width: 120px;
+   box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+    font-size: 19px;
+    border: 1px solid black;
+  
+}
+#pbut:hover{
+   
+    background: linear-gradient(
+        135deg,
+        #e4a5a5,
+        #c76065,
+        #FF4D5A
+    );
+    
+}
+
