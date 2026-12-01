@@ -1,0 +1,10 @@
+.StudState{
+    height: 300px;
+    width: 500px;
+    border: 1px solid red;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
