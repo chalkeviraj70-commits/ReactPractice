@@ -22,6 +22,10 @@ import img4 from './Ass1_12/kota.jpg'
 import img5 from './Ass1_12/bhaukaal.jpg'
 import img6 from './Ass1_12/Dark.jpg'
 import StateEx from './Ass1_12/StateProject';
+import CalcWithProps from './Ass2_12/Calculator/CalcWithProps';
+import PropsWithArrayMap from './Ass2_12/Calculator/PropsWithArrayMap';
+import StateWithIncDic from './Ass2_12/Calculator/StateWithIncDic';
+
 
 function App() {
   return (
@@ -94,9 +98,22 @@ function App() {
           />
           </div>
           </div> */}
-       <div className='stateapp'>
+       {/* <div className='stateapp'>
           <StateEx />
-</div>
+</div> */}
+
+{/* <CalcWithProps   a={10}  b={20} /> */}
+
+{/* <PropsWithArrayMap   pname="viraj" /> */}
+{/* <PropsWithArrayMap   pname="raj" />
+<PropsWithArrayMap   pname="ved" />
+<PropsWithArrayMap   pname="spiderman" />
+<PropsWithArrayMap   pname="iron man" /> */}
+{/* <PropsWithArrayMap   pname="viraj" /> */}
+
+<StateWithIncDic />
+
+
       </div>
 
 
