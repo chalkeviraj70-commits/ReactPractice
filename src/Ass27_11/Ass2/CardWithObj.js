@@ -36,6 +36,12 @@ function CardWithobj() {
       uname: <img src={pic6} height={300} width={350}></img>,
       time:<p>(इ.स. १६५०–१६५७)</p>,
       Click: <a href="https://www.youtube.com/watch?v=4q686FcP9PA">Click</a>,
+    },
+      {
+      Mname: "Chatrapati Sambhaji Maharaj",
+      uname: <img src={pic1} height={300} width={350}></img>,
+      time:<p>(इ.स. १६५७–१६८९)</p>,
+      Click:<a href="https://www.youtube.com/watch?v=77vRyWNqZjM">Click</a>,
     }
   ];
   return (

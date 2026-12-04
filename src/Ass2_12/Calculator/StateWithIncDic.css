@@ -1,0 +1,28 @@
+.StateApp{
+    height: 200px;
+    width: 250px;
+    border: 1px solid red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h3{
+    font-size: 60px;
+    color: rgb(4, 48, 48);
+}
+.classdiv{
+    height: 100px;
+
+    width: 100%;
+    /* background-color: blueviolet; */
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+/* body{
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */

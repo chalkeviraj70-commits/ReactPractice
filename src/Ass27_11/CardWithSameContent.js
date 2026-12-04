@@ -21,6 +21,7 @@ function CardSameContent(){
          <br/>
 
         <button> <a  href='https://www.youtube.com/watch?v=SRhuXVuhpT0'> Click Here</a></button>
+        <br></br>
          <pre>
             "प्रतिपच्चन्द्रलेखेव वर्धिष्णुर्विश्ववन्दिता ।
             <br/>

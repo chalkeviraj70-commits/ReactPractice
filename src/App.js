@@ -25,6 +25,9 @@ import StateEx from './Ass1_12/StateProject';
 import CalcWithProps from './Ass2_12/Calculator/CalcWithProps';
 import PropsWithArrayMap from './Ass2_12/Calculator/PropsWithArrayMap';
 import StateWithIncDic from './Ass2_12/Calculator/StateWithIncDic';
+import ParentClass from './PropsDilling/ParentClass';
+import Googleicon from './PropsDilling/AddIconandfonts/Googleicon';
+import Fonts from './PropsDilling/AddIconandfonts/Fonts';
 
 
 function App() {
@@ -33,11 +36,13 @@ function App() {
       
 
       {/* <Basicjsx />
-      <Attr/> */}
+      <Attr/>  */}
       {/* <Express /> */}
       {/* <Obj /> */}
       {/* <DateTime /> */}
+  
       {/* <ArraywithObj /> */}
+     
       {/* <ArraywithMap /> */}
       {/* <Calc/> */}
       {/* <Heading />
@@ -48,14 +53,19 @@ function App() {
         <CardSameContent />
         <CardSameContent />
         <CardSameContent />
-      </div> */}
+      </div>  */}
+
       {/* <HeaderPart />
 
       <div className='Appdiv'>
 
       <CardWithobj /> */}
+
+
       {/* <Greatingmsg /> */}
-      {/* <div className=' outter'>
+
+{/* 
+      <div className=' outter'>
       <div className='propsApp'>
       <PropsSample sid={1} 
         sname={"Scam 1992: The Harshad Mehta Story"} 
@@ -97,22 +107,28 @@ function App() {
         discription="Dark is a German science-fiction mystery thriller series on Netflix about missing children in the fictional town of Winden exposing deep secrets, time travel, and intertwined fates across four families and multiple generations."
           />
           </div>
-          </div> */}
-       {/* <div className='stateapp'>
+          </div>
+
+           */}
+
+           
+        {/* <div className='stateapp'>
           <StateEx />
-</div> */}
+</div>  */}
 
 {/* <CalcWithProps   a={10}  b={20} /> */}
 
-{/* <PropsWithArrayMap   pname="viraj" /> */}
-{/* <PropsWithArrayMap   pname="raj" />
-<PropsWithArrayMap   pname="ved" />
-<PropsWithArrayMap   pname="spiderman" />
-<PropsWithArrayMap   pname="iron man" /> */}
-{/* <PropsWithArrayMap   pname="viraj" /> */}
+{/* <PropsWithArrayMap  pid={1} pname="viraj"   /> */}
 
+
+ {/* <div className='StateApp'>
 <StateWithIncDic />
+</div>  */}
 
+
+{/* <ParentClass /> */}
+{/* <Googleicon /> */}
+<Fonts />
 
       </div>
 

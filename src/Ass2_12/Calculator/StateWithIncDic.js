@@ -1,5 +1,5 @@
 import { Component } from "react";
-
+import './StateWithIncDic.css'
 class StateWithIncDic extends Component{
     state={
      x:0
@@ -27,8 +27,10 @@ class StateWithIncDic extends Component{
         <div id="statediv" >
          <h3 >{this.state.x}</h3>
         </div>
+        <div className="classdiv">
         <button  id="inc" onClick={this.Increment} >Increment</button>
         <button id="dic" onClick={this.Decrement}>Decrement</button>
+        </div>
         
         
         

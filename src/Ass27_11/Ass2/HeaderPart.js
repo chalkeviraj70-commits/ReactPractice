@@ -22,7 +22,7 @@ function HeaderPart(){
     </div>
     </div>
 
-    <h1>Brave Maratha Warriors</h1>
+    <h1 id='diffh1'>Brave Maratha Warriors</h1>
     
     
     </>)

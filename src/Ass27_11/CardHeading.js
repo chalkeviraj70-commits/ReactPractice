@@ -22,7 +22,7 @@ function Heading(){
         </div>
         </div>
          <div className='Head'>
-        <h1>Card with Same Content</h1>
+        <h1 id='Sameh1'>Card with Same Content</h1>
        </div>
         </>
     )
