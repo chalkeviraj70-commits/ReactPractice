@@ -28,6 +28,7 @@ import StateWithIncDic from './Ass2_12/Calculator/StateWithIncDic';
 import ParentClass from './PropsDilling/ParentClass';
 import Googleicon from './PropsDilling/AddIconandfonts/Googleicon';
 import Fonts from './PropsDilling/AddIconandfonts/Fonts';
+import MatchAssignment from './MatchingAss.js/MatchAssignment';
 
 
 function App() {
@@ -118,7 +119,7 @@ function App() {
 
 {/* <CalcWithProps   a={10}  b={20} /> */}
 
-{/* <PropsWithArrayMap  pid={1} pname="viraj"   /> */}
+{/* <PropsWithArrayMap arr={[1,"viraj" ,"dombivli"]}   /> */}
 
 
  {/* <div className='StateApp'>
@@ -128,7 +129,9 @@ function App() {
 
 {/* <ParentClass /> */}
 {/* <Googleicon /> */}
-<Fonts />
+{/* <Fonts /> */}
+
+<MatchAssignment  arr1={["x","x","x"]} />
 
       </div>
 
