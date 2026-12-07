@@ -1,28 +1,15 @@
-const PropsWithArrayMap=(val)=>{
+const PropsWithArrayMap=(props)=>{
   
-  let arr=[{
-      
-          id:val.pid,
-          sname:val.pname
-  },
-  {
-      
-          id:val.pid,
-          sname:val.pname
-  }
-
-
   
-]
-
+ 
 
     return(
         <>
-          {arr.map((item,index)=>{
+          {props.arr.map((val)=>{
             return(
-                 <div key={index}>
-                    <h1>{item.id}</h1>
-                    <h1>{item.sname}</h1>
+                 <div>
+                    <h1>{val}</h1>
+                    {/* <h1>{item.sname}</h1> */}
                   
 
                     
