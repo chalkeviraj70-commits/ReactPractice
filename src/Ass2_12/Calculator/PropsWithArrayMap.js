@@ -5,19 +5,18 @@ const PropsWithArrayMap=(props)=>{
 
     return(
         <>
-          {props.arr.map((val)=>{
-            return(
+          
+           
                  <div>
-                    <h1>{val}</h1>
-                    {/* <h1>{item.sname}</h1> */}
+                    <h1>id :{props.id}</h1>
+                    <h1>Name: {props.uname}</h1>
                   
 
                     
                  </div>
-            )
+            
 
 
-          })}
         
         
         </>
